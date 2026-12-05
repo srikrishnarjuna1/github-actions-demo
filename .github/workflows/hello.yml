@@ -23,7 +23,7 @@ jobs:
       - name: Run basic test
         run: |
           echo "Running basic test..."
-          test -f missing.txt
+          test -f app.txt
 
       - name: Build step
         run: |
